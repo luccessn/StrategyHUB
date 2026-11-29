@@ -90,7 +90,7 @@ export const Museum = () => {
   ];
 
   return (
-    <div className="relative  h-full w-full flex flex-col gap-14 ">
+    <div className="relative  h-full w-full flex flex-col gap-32 ">
       {/* bg-[#000000]  */}
       <div className="">
         <div
@@ -125,35 +125,40 @@ export const Museum = () => {
           ))}
         </div>
       </div>
-      <div style={{ width: "100%", height: "800px", position: "relative" }}>
-        <FlexCarousel
-          items={items2}
-          preset="liquid"
-          intro="rise"
-          cardHeight={0.65}
-          gap={12}
-          squeeze={0.2}
-          focusOnClick
-          captions
-          fit="natural"
-          radius={0}
-          lensWidth={1}
-          lensHeight={1.28}
-          tilt={62}
-          roundness={1}
-          bend={0.34}
-          reach={0.38}
-          curl="twist"
-          dispersion={0.45}
-          liquid={0}
-          followCursor={false}
-          autoplay={true}
-          interval={4}
-          captureWheel
-        />
-      </div>
-      <div>
-        <MuseumTabs />
+      <div className="flex flex-col gap-2">
+        <div
+          style={{ width: "100%", height: "800px", position: "relative" }}
+          className="z-50"
+        >
+          <FlexCarousel
+            items={items2}
+            preset="liquid"
+            intro="rise"
+            cardHeight={0.65}
+            gap={12}
+            squeeze={0.2}
+            focusOnClick
+            captions
+            fit="natural"
+            radius={0}
+            lensWidth={1}
+            lensHeight={1.28}
+            tilt={62}
+            roundness={1}
+            bend={0.34}
+            reach={0.38}
+            curl="twist"
+            dispersion={0.45}
+            liquid={0}
+            followCursor={false}
+            autoplay={true}
+            interval={4}
+            captureWheel
+          />
+        </div>
+        <div className="z-10">
+          <MuseumTabs />
+        </div>
       </div>
     </div>
   );
